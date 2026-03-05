@@ -181,7 +181,7 @@ function HomePage() {
           color: "white",
         }}
       >
-        <p>© 2025 Patient History Saver | Smart India Hackathon Demo</p>
+        <p>© 2025 Patient History Saver | Demo</p>
       </footer>
     </div>
   );
